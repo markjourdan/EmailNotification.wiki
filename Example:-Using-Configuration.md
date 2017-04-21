@@ -1,7 +1,8 @@
 The following sample code shows you a simple example using a configuration file to use with the Email Notification service.
 
-```xml
 # Configuration File
+
+```xml
 	<?xml version="1.0" encoding="utf-8" ?>
 	<configuration>
 	  <configSections>
