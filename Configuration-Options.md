@@ -1,5 +1,5 @@
 # Basic Configuration Setup
-
+```xml
 	<configuration>
 	   <configSections>
 		<section name="EmailNotificationSettings" type="EmailNotification.Config.EmailNotificationConfigurationSectionHandler, EmailNotification" allowLocation="false" allowDefinition="Everywhere"/>
@@ -13,7 +13,7 @@
 		</TestEmailAccounts>
 	   </EmailNotificationSettings>
 	</configuration>
-
+```
 # Definitions
 | *Key* 						| *Options* 		| *Description*																				|
 | ------						| -----				|  ----																						|
