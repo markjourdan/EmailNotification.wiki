@@ -1,0 +1,16 @@
+# Basic Configuration Setup
+
+	<configuration>
+	   <configSections>
+		<section name="EmailNotificationSettings" type="EmailNotification.Config.EmailNotificationConfigurationSectionHandler, EmailNotification" allowLocation="false" allowDefinition="Everywhere"/>
+	   </configSections>
+	   <EmailNotificationSettings isEnabled="true">
+		<ServerSettings smtpServer="smtp.gmail.com" isSSLEnabled="true" smtpServerConnectionLimit="4" smtpServerPassword="password" 
+			   smtpServerUser="test@gmail.com" smtpServerRequiredLogin="true"/>
+		<DefaultFrom emailAddress="store@gmail.com" displayName="Store"></DefaultFrom>
+		<TestEmailAccounts isTestEmailAccountsBlocked="true">
+		  <add account="mailinator.com"></add>
+		</TestEmailAccounts>
+		</EmailNotificationSettings>
+	</configuration>
+
