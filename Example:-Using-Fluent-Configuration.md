@@ -3,6 +3,7 @@ The following sample code shows you a simple example using fluent code to config
 ```C#
 using System;
 using System.Collections.Generic;
+using EmailNotification.Core;
 
 namespace EmailNotification
 {
