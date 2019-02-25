@@ -41,6 +41,7 @@ The following sample code shows you a simple example using a configuration file 
 ```C#
 	using System;
 	using System.Collections.Generic;
+        using EmailNotification.Core;
 
 	namespace EmailNotification.Example
 	{
